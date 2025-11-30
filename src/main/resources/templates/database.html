@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+      th:replace="layout :: layout (~{::body})">
+<body>
+<div th:with="pageTitle=${'Database'}"
+     th:fragment="body">
+    <h1>Database page</h1>
+    <p>Here we will later display data from towns, counties and populations.</p>
+</div>
+</body>
+</html>
